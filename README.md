@@ -11,3 +11,5 @@
 [Ejercicios.Actividad.4-2026-2.pdf](https://drive.google.com/file/d/1xHAeBRC35wrqZyZ7sGDxPBLuAL2bQsyN/view?usp=drive_link)
 ## Actividad #5
 [Ejercicios.Actividad.5-2026-2.pdf](https://drive.google.com/file/d/1j1dImTGr2mL6jWaNlAU3CjKUR6bCr2oX/view?usp=sharing)
+## Actividad #6
+[Ejercicios.Actividad.6-2026-2.pdf](https://drive.google.com/file/d/1dKxaqJh5oXdJ3q-iQpES-Eb6KnJ77ebK/view?usp=drive_link)
